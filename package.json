@@ -1,0 +1,38 @@
+{
+  "name": "revisord",
+  "version": "0.1.0",
+  "description": "Check a website's Content Security Policy from the command line. By Revisord.",
+  "keywords": [
+    "csp",
+    "content-security-policy",
+    "csp-checker",
+    "security-headers",
+    "xss",
+    "cli"
+  ],
+  "homepage": "https://revisord.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/revisordhq/revisord.git"
+  },
+  "bugs": {
+    "url": "https://github.com/revisordhq/revisord/issues"
+  },
+  "license": "MIT",
+  "author": "Revisord (https://revisord.com)",
+  "type": "module",
+  "bin": {
+    "revisord": "bin/revisord.js"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/cli.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
